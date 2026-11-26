@@ -1,0 +1,55 @@
+field,value,unit,source_url,source_page,source_date,notes
+company_name,"Anthropic, PBC",text,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,cover,2026-11-18,Delaware public benefit corporation
+ticker,ANT,text,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm,1,2026-11-18,Nasdaq Global Select Market
+price_range_low,70.0,USD/share,https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm,cover,2026-11-10,"S-1/A No. 2, first filing with a price range"
+price_range_high,78.0,USD/share,https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm,cover,2026-11-10,Unchanged in S-1/A No. 3 (2026-11-17)
+range_primary_shares,801351354,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm,cover,2026-11-10,Primary Class A shares at launch
+range_secondary_shares,23648646,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm,cover,2026-11-10,Selling stockholder shares at launch
+final_issue_price,83.0,USD/share,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm,1,2026-11-18,Priced 2026-11-18
+primary_shares,956351354,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm,1,2026-11-18,Base Class A shares sold by Anthropic (upsized)
+secondary_shares,23648646,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm,1,2026-11-18,Class A shares sold by selling stockholders
+greenshoe_shares,147000000,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm,1,2026-11-18,100% primary; exercised in full per 8-K
+greenshoe_exercised_shares,147000000,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm,Item 8.01,2026-11-25,"Full exercise; IPO totalled 1,127,000,000 shares"
+ipo_total_shares,1127000000,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm,Item 8.01,2026-11-25,"1,103,351,354 primary + 23,648,646 secondary"
+base_offering_size,81340.0,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm,1,2026-11-18,Excluding option to purchase additional shares
+private_placement_shares,313253007,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm,1,2026-11-18,"Class N, concurrent private placement at the IPO price"
+private_placement_amount,26000.0,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm,1,2026-11-18,"AMD, Broadcom, Google, Micron, Microsoft, NVIDIA, TSMC"
+pp_google_shares,120481927,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,20,2026-11-18,
+pp_nvidia_shares,120481927,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,20,2026-11-18,
+pp_amd_shares,30120481,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,20,2026-11-18,
+pp_broadcom_shares,12048192,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,20,2026-11-18,
+pp_micron_shares,12048192,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,20,2026-11-18,
+pp_microsoft_shares,12048192,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,20,2026-11-18,
+pp_tsmc_shares,6024096,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,20,2026-11-18,
+gross_proceeds_total,119500.0,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm,Item 8.01,2026-11-25,"IPO incl. secondary and greenshoe, plus private placement; stated as approximately $119.5 billion"
+underwriting_discount_per_share,0.56122,USD/share,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,330,2026-11-18,Base shares only; no discount on option shares or private placement
+underwriting_discount_company,536.723507,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,330,2026-11-18,
+underwriting_discount_sellers,13.272093,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,330,2026-11-18,
+offering_expenses_company,69.0,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,337,2026-11-18,Excluding underwriting discounts
+net_proceeds_base,104800.0,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,129,2026-11-18,"IPO primary + private placement, approximately $104.8 billion"
+net_proceeds_with_greenshoe,117000.0,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,129,2026-11-18,Approximately $117.0 billion with option exercised in full
+rsu_tax_withholding,4300.0,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,129,2026-11-18,Use of proceeds: RSU Settlement tax obligations
+insider_indications_max,305.0,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,cover,2026-11-18,Non-binding indications from directors and affiliates
+shares_outstanding_post_base,13219642276,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,21,2026-11-18,"All classes, after IPO and private placement, before option"
+shares_outstanding_post_greenshoe,13366642276,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,21,2026-11-18,"All classes, option exercised in full"
+class_a_post_base,7583103996,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,21,2026-11-18,
+class_a_post_greenshoe,7730103996,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,21,2026-11-18,
+class_n_issued_post,5636538278,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,21; 132,2026-11-18,Includes Class N held by wholly owned subsidiary (Initial Public Benefit Issuance)
+class_n_outstanding_accounting_post,4789697318,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,132,2026-11-18,Excludes subsidiary-held Class N
+amazon_note_conversion_shares,1547676309,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,122,2026-11-18,"Class N issuable after the IPO on conversion of remaining notes, all held by Amazon"
+convertible_notes_pro_forma,109742.0,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,132,2026-11-18,"Convertible notes payable, pro forma as adjusted, 2026-09-30"
+options_outstanding,1774342693,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,133,2026-11-18,Class A options outstanding 2026-09-30
+options_wtd_avg_exercise_price,2.91,USD/share,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,133,2026-11-18,
+rsus_unvested,1026660010,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,133,2026-11-18,Service condition not satisfied as of 2026-11-19
+rsus_granted_after_q3,47041287,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,133,2026-11-18,
+cash_pro_forma_as_adjusted,232351.0,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,132,2026-11-18,"Cash, equivalents and short-term investments, 2026-09-30, base deal"
+cash_pro_forma_as_adjusted_greenshoe,244600.0,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,132,2026-11-18,Stated as $244.6 billion with option exercised in full
+credit_facility_drawn,0.0,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,130,2026-11-18,Prospectus: no amounts currently outstanding under the A&R Credit Agreement
+ntbv_per_share_pro_forma_as_adjusted,9.7,USD/share,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,135,2026-11-18,
+dilution_per_share_new_investors,73.3,USD/share,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,135,2026-11-18,
+lead_bookrunners,Goldman Sachs; Morgan Stanley,text,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm,1,2026-11-18,Plus 8 bookrunners and 12 co-managers
+date_public_s1,2026-10-26,date,https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm,cover,2026-10-26,
+date_range_set,2026-11-10,date,https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm,cover,2026-11-10,Peer prices taken at Nasdaq close on this date
+date_pricing,2026-11-18,date,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm,1,2026-11-18,
+date_first_trade,2026-11-19,date,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm,1,2026-11-18,
+date_closing,2026-11-20,date,https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm,Item 8.01,2026-11-25,

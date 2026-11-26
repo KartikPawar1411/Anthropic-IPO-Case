@@ -1,0 +1,297 @@
+{
+ "terms": {
+  "company_name": "Anthropic, PBC",
+  "ticker": "ANT",
+  "price_range_low": 70.0,
+  "price_range_high": 78.0,
+  "range_primary_shares": 801351354.0,
+  "range_secondary_shares": 23648646.0,
+  "final_issue_price": 83.0,
+  "primary_shares": 956351354.0,
+  "secondary_shares": 23648646.0,
+  "greenshoe_shares": 147000000.0,
+  "greenshoe_exercised_shares": 147000000.0,
+  "ipo_total_shares": 1127000000.0,
+  "base_offering_size": 81340.0,
+  "private_placement_shares": 313253007.0,
+  "private_placement_amount": 26000.0,
+  "pp_google_shares": 120481927.0,
+  "pp_nvidia_shares": 120481927.0,
+  "pp_amd_shares": 30120481.0,
+  "pp_broadcom_shares": 12048192.0,
+  "pp_micron_shares": 12048192.0,
+  "pp_microsoft_shares": 12048192.0,
+  "pp_tsmc_shares": 6024096.0,
+  "gross_proceeds_total": 119500.0,
+  "underwriting_discount_per_share": 0.56122,
+  "underwriting_discount_company": 536.723507,
+  "underwriting_discount_sellers": 13.272093,
+  "offering_expenses_company": 69.0,
+  "net_proceeds_base": 104800.0,
+  "net_proceeds_with_greenshoe": 117000.0,
+  "rsu_tax_withholding": 4300.0,
+  "insider_indications_max": 305.0,
+  "shares_outstanding_post_base": 13219642276.0,
+  "shares_outstanding_post_greenshoe": 13366642276.0,
+  "class_a_post_base": 7583103996.0,
+  "class_a_post_greenshoe": 7730103996.0,
+  "class_n_issued_post": 5636538278.0,
+  "class_n_outstanding_accounting_post": 4789697318.0,
+  "amazon_note_conversion_shares": 1547676309.0,
+  "convertible_notes_pro_forma": 109742.0,
+  "options_outstanding": 1774342693.0,
+  "options_wtd_avg_exercise_price": 2.91,
+  "rsus_unvested": 1026660010.0,
+  "rsus_granted_after_q3": 47041287.0,
+  "cash_pro_forma_as_adjusted": 232351.0,
+  "cash_pro_forma_as_adjusted_greenshoe": 244600.0,
+  "credit_facility_drawn": 0.0,
+  "ntbv_per_share_pro_forma_as_adjusted": 9.7,
+  "dilution_per_share_new_investors": 73.3,
+  "lead_bookrunners": "Goldman Sachs; Morgan Stanley",
+  "date_public_s1": "2026-10-26",
+  "date_range_set": "2026-11-10",
+  "date_pricing": "2026-11-18",
+  "date_first_trade": "2026-11-19",
+  "date_closing": "2026-11-20"
+ },
+ "operating": {
+  "ltm_revenue": 35.282,
+  "run_rate_revenue": 67.824,
+  "ltm_adjusted_operating_income": 2.36,
+  "ltm_operating_income": -4.096,
+  "q3_yoy_growth": 11.26917510853835,
+  "nine_month_growth": 12.061689587426326,
+  "fy2025_growth": 10.878238341968911
+ },
+ "valuation": {
+  "range_low": {
+   "price": 70.0,
+   "basic_shares": 13366642276.0,
+   "fd_shares": 17688600614.476715,
+   "market_cap_basic": 935.66495932,
+   "market_cap_fd": 1238.20204301337,
+   "net_cash": 244.6,
+   "ev": 993.60204301337,
+   "ev_ltm_revenue": 28.161726744894565,
+   "ev_run_rate_revenue": 14.649711650940228,
+   "ev_ltm_adjusted_operating_income": 421.0178148361737,
+   "pe": null
+  },
+  "range_high": {
+   "price": 78.0,
+   "basic_shares": 13366642276.0,
+   "fd_shares": 17696165943.761154,
+   "market_cap_basic": 1042.598097528,
+   "market_cap_fd": 1380.30094361337,
+   "net_cash": 244.6,
+   "ev": 1135.70094361337,
+   "ev_ltm_revenue": 32.18924504317698,
+   "ev_run_rate_revenue": 16.744824009397412,
+   "ev_ltm_adjusted_operating_income": 481.22921339549583,
+   "pe": null
+  },
+  "ipo_price": {
+   "price": 83.0,
+   "basic_shares": 13366642276.0,
+   "fd_shares": 17700153692.630962,
+   "market_cap_basic": 1109.431308908,
+   "market_cap_fd": 1469.1127564883698,
+   "net_cash": 244.6,
+   "ev": 1224.5127564883699,
+   "ev_ltm_revenue": 34.70644397960348,
+   "ev_run_rate_revenue": 18.05426923343315,
+   "ev_ltm_adjusted_operating_income": 518.861337495072,
+   "pe": null
+  },
+  "listing_close": {
+   "price": 97.17,
+   "basic_shares": 13366642276.0,
+   "fd_shares": 17709225421.18061,
+   "market_cap_basic": 1298.83662995892,
+   "market_cap_fd": 1720.80543417612,
+   "net_cash": 244.6,
+   "ev": 1476.20543417612,
+   "ev_ltm_revenue": 41.8401857654362,
+   "ev_run_rate_revenue": 21.765236998350435,
+   "ev_ltm_adjusted_operating_income": 625.5107771932712,
+   "pe": null
+  }
+ },
+ "peers": {
+  "GOOGL": {
+   "name": "Alphabet Inc.",
+   "price": 287.38,
+   "shares": 12294000000.0,
+   "market_cap": 3533.04972,
+   "ev": 3394.06972,
+   "ltm_revenue": 471.098,
+   "operating_margin": 0.33321304696687315,
+   "revenue_growth": 0.22212018387655785,
+   "ev_ltm_revenue": 7.2045937787891265,
+   "ev_ltm_operating_income": 21.621583681581896,
+   "pe": 14.989985829083473
+  },
+  "MSFT": {
+   "name": "Microsoft Corporation",
+   "price": 533.16,
+   "shares": 7426194552.0,
+   "market_cap": 3959.34988734432,
+   "ev": 3930.32188734432,
+   "ltm_revenue": 346.445,
+   "operating_margin": 0.4710444659325434,
+   "revenue_growth": 0.1791383605843193,
+   "ev_ltm_revenue": 11.344721059170489,
+   "ev_ltm_operating_income": 24.08418287371436,
+   "pe": 27.759392329467786
+  },
+  "META": {
+   "name": "Meta Platforms, Inc.",
+   "price": 641.39,
+   "shares": 2556241253.0,
+   "market_cap": 1639.5475772616699,
+   "ev": 1640.7675772616699,
+   "ltm_revenue": 241.605,
+   "operating_margin": 0.3285528031290743,
+   "revenue_growth": 0.27524306178678115,
+   "ev_ltm_revenue": 6.791115983782082,
+   "ev_ltm_operating_income": 20.669785553812925,
+   "pe": 21.78829721672939
+  }
+ },
+ "peer_summary": {
+  "ev_ltm_revenue": {
+   "median": 7.2045937787891265,
+   "low": 6.791115983782082,
+   "high": 11.344721059170489
+  },
+  "ev_ltm_operating_income": {
+   "median": 21.621583681581896,
+   "low": 20.669785553812925,
+   "high": 24.08418287371436
+  },
+  "pe": {
+   "median": 21.78829721672939,
+   "low": 14.989985829083473,
+   "high": 27.759392329467786
+  },
+  "operating_margin": {
+   "median": 0.33321304696687315,
+   "low": 0.3285528031290743,
+   "high": 0.4710444659325434
+  },
+  "revenue_growth": {
+   "median": 0.22212018387655785,
+   "low": 0.1791383605843193,
+   "high": 0.27524306178678115
+  }
+ },
+ "premium": {
+  "ev_ltm_revenue": 3.817265906341853
+ },
+ "proceeds": {
+  "gross_primary_ipo": 91.578162382,
+  "gross_secondary": 1.962837618,
+  "gross_private_placement": 25.999999581,
+  "gross_total": 119.540999581,
+  "gross_ipo": 93.541,
+  "secondary_share_of_ipo": 0.020983714285714286,
+  "primary_share_of_total_raise": 0.9835802141116446,
+  "underwriting_fee_pct": 0.006761686746987953,
+  "fees_and_expenses": 0.605723507,
+  "net_proceeds_reported": 117.0,
+  "net_proceeds_calc": 116.972438456,
+  "rsu_tax": 4.3,
+  "gcp": 112.7,
+  "primary_ipo_shares": 1103351354.0,
+  "ntbv": 9.7,
+  "ntbv_dilution": 73.3,
+  "cash_after": 244.6,
+  "new_shares": 1416604361.0,
+  "dilution": 0.1059805695214522,
+  "pp_share_of_post": 0.023435429820879573,
+  "float_pct": 0.08431436831548525
+ },
+ "demand": {
+  "listing_open": 111.5,
+  "pp": 26.0,
+  "listing_open_gain_pct": 0.34337349397590367,
+  "price_vs_range_top": 0.0641025641025641,
+  "price_vs_range_mid": 0.12162162162162171,
+  "primary_upsize": 0.19342327086153532,
+  "base_deal_upsize": 0.18787878787878798,
+  "greenshoe_pct_of_base": 0.15,
+  "listing_close": 97.17,
+  "listing_gain_per_share": 14.170000000000002,
+  "listing_gain_pct": 0.17072289156626508,
+  "money_left_on_table_ipo": 15.969590000000002,
+  "money_left_primary": 15.634488686180003,
+  "money_left_secondary": 0.3351013138200001,
+  "private_placement_gain": 4.438795109190001
+ },
+ "aftermarket": {
+  "Listing day": {
+   "date": "2026-11-19",
+   "ANT": 0.17072289156626508,
+   "COMP": -0.0225412486676152,
+   "NDX": -0.022097811423846814,
+   "excess_vs_COMP": 0.19326414023388028,
+   "excess_vs_NDX": 0.1928207029901119
+  },
+  "+30 days": null,
+  "+90 days": null,
+  "+180 days": null,
+  "Latest (+6 days)": {
+   "date": "2026-11-25",
+   "ANT": -0.002530120481927689,
+   "COMP": -0.0345511316469832,
+   "NDX": -0.03943611692762927,
+   "excess_vs_COMP": 0.03202101116505551,
+   "excess_vs_NDX": 0.03690599644570158
+  }
+ },
+ "analytics": {
+  "subsidiary_held_class_n": 846840960.0,
+  "implied_revenue_at_peer_median": 169.96277570755325,
+  "implied_revenue_x_ltm": 4.817265906341853,
+  "implied_revenue_x_run_rate": 2.5059385425152345,
+  "run_rate_multiple_x_peer_median": 2.5059385425152345,
+  "sensitivity": {
+   "basic_ex_sub_notes_debt": {
+    "label": "Basic ex subsidiary-held Class N; notes as debt",
+    "shares": 12519801316.0,
+    "ev": 904.285509228,
+    "ev_ltm_revenue": 25.630222471175106,
+    "x_peer_median": 3.5574833582751655
+   },
+   "basic_notes_debt": {
+    "label": "Basic (prospectus count); notes as debt",
+    "shares": 13366642276.0,
+    "ev": 974.5733089079998,
+    "ev_ltm_revenue": 27.62239410770364,
+    "x_peer_median": 3.8339974404977664
+   },
+   "fd_ex_sub": {
+    "label": "Fully diluted ex subsidiary-held Class N; notes as shares",
+    "shares": 16853312732.630962,
+    "ev": 1154.22495680837,
+    "ev_ltm_revenue": 32.714272343074946,
+    "x_peer_median": 4.540751824119253
+   },
+   "fd": {
+    "label": "Fully diluted; notes as shares (base case)",
+    "shares": 17700153692.630962,
+    "ev": 1224.5127564883699,
+    "ev_ltm_revenue": 34.70644397960348,
+    "x_peer_median": 4.817265906341853
+   }
+  },
+  "sensitivity_low": 25.630222471175106,
+  "sensitivity_high": 34.70644397960348,
+  "anthropic_growth_9m": 12.061689587426326,
+  "peer_growth_median": 0.22212018387655785,
+  "money_left_day_one": 15.969590000000002,
+  "money_left_latest": -0.23666999999999297,
+  "latest_close": 82.79
+ }
+}

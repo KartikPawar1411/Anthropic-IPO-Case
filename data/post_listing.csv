@@ -1,0 +1,19 @@
+label,target_date,date,series,close,source_url,source_page,source_date,notes
+Pricing (2026-11-18),2026-11-18,2026-11-18,ANT,83.0,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm,1,2026-11-18,IPO price used as base; not a traded close
+Pricing (2026-11-18),2026-11-18,2026-11-18,COMP,24429.88,https://api.nasdaq.com/api/quote/COMP/historical?assetclass=index,close,2026-11-18,
+Pricing (2026-11-18),2026-11-18,2026-11-18,NDX,27116.26,https://api.nasdaq.com/api/quote/NDX/historical?assetclass=index,close,2026-11-18,
+Listing day,2026-11-19,2026-11-19,ANT,97.17,https://api.nasdaq.com/api/quote/ANT/historical?assetclass=stocks,close,2026-11-19,ANT opened at $111.50
+Listing day,2026-11-19,2026-11-19,COMP,23879.2,https://api.nasdaq.com/api/quote/COMP/historical?assetclass=index,close,2026-11-19,
+Listing day,2026-11-19,2026-11-19,NDX,26517.05,https://api.nasdaq.com/api/quote/NDX/historical?assetclass=index,close,2026-11-19,
++30 days,2026-12-19,,ANT,,https://api.nasdaq.com/api/quote/ANT/historical?assetclass=stocks,close,,NOT YET ELAPSED: 2026-12-19 is a Saturday; use the 2026-12-21 close
++30 days,2026-12-19,,COMP,,https://api.nasdaq.com/api/quote/COMP/historical?assetclass=index,close,,NOT YET ELAPSED: 2026-12-19 is a Saturday; use the 2026-12-21 close
++30 days,2026-12-19,,NDX,,https://api.nasdaq.com/api/quote/NDX/historical?assetclass=index,close,,NOT YET ELAPSED: 2026-12-19 is a Saturday; use the 2026-12-21 close
++90 days,2027-02-17,,ANT,,https://api.nasdaq.com/api/quote/ANT/historical?assetclass=stocks,close,,NOT YET ELAPSED
++90 days,2027-02-17,,COMP,,https://api.nasdaq.com/api/quote/COMP/historical?assetclass=index,close,,NOT YET ELAPSED
++90 days,2027-02-17,,NDX,,https://api.nasdaq.com/api/quote/NDX/historical?assetclass=index,close,,NOT YET ELAPSED
++180 days,2027-05-18,,ANT,,https://api.nasdaq.com/api/quote/ANT/historical?assetclass=stocks,close,,NOT YET ELAPSED
++180 days,2027-05-18,,COMP,,https://api.nasdaq.com/api/quote/COMP/historical?assetclass=index,close,,NOT YET ELAPSED
++180 days,2027-05-18,,NDX,,https://api.nasdaq.com/api/quote/NDX/historical?assetclass=index,close,,NOT YET ELAPSED
+Latest (+6 days),2026-11-25,2026-11-25,ANT,82.79,https://api.nasdaq.com/api/quote/ANT/historical?assetclass=stocks,close,2026-11-25,Latest close available when built (2026-11-26); extra to the requested checkpoints
+Latest (+6 days),2026-11-25,2026-11-25,COMP,23585.8,https://api.nasdaq.com/api/quote/COMP/historical?assetclass=index,close,2026-11-25,Latest close available when built (2026-11-26); extra to the requested checkpoints
+Latest (+6 days),2026-11-25,2026-11-25,NDX,26046.9,https://api.nasdaq.com/api/quote/NDX/historical?assetclass=index,close,2026-11-25,Latest close available when built (2026-11-26); extra to the requested checkpoints
