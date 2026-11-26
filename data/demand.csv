@@ -1,0 +1,9 @@
+signal,value,unit,source_url,source_page,source_date,notes
+Subscription by investor category,,x,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,n/a,,NOT APPLICABLE: US IPOs do not publish book subscription by category; no exchange or registrar data exists
+Price vs top of range,83.0,USD/share,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm,1,2026-11-18,Range $70-78 (S-1/A No. 2)
+Primary shares at launch,801351354,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm,cover,2026-11-10,
+Primary shares at pricing,956351354,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm,1,2026-11-18,
+Greenshoe exercised,147000000,shares,https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm,Item 8.01,2026-11-25,Full exercise
+Concurrent private placement,26000.0,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm,1,2026-11-18,Strategic investors at the IPO price; not subject to underwriter lock-up
+Listing-day open,111.5,USD/share,https://api.nasdaq.com/api/quote/ANT/historical?assetclass=stocks,"open, 11/19/2026",2026-11-19,First trade day
+Insider indications of interest (max),305.0,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,cover,2026-11-18,Non-binding

@@ -1,0 +1,45 @@
+metric,period,value,unit,source_url,source_page,source_date,notes
+revenue,FY2023,41,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,
+revenue,FY2024,386,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,
+revenue,FY2025,4585,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,
+revenue,9M2025,2545,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,
+revenue,9M2026,33242,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,
+operating_loss,FY2023,-551,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,
+operating_loss,FY2024,-2980,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,
+operating_loss,FY2025,-8060,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,
+operating_loss,9M2025,-5224,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,
+operating_loss,9M2026,-1260,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,
+net_loss,FY2023,-1531,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,"Includes fair-value changes on convertible notes, derivatives and SAFEs"
+net_loss,FY2024,-8309,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,"Includes fair-value changes on convertible notes, derivatives and SAFEs"
+net_loss,FY2025,-41965,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,"Includes fair-value changes on convertible notes, derivatives and SAFEs"
+net_loss,9M2025,-25107,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,"Includes fair-value changes on convertible notes, derivatives and SAFEs"
+net_loss,9M2026,-104039,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,"Includes fair-value changes on convertible notes, derivatives and SAFEs"
+fair_value_change_notes,FY2023,-1045,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,
+fair_value_change_notes,FY2024,-5434,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,
+fair_value_change_notes,FY2025,-34308,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,
+fair_value_change_notes,9M2025,-20107,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,
+fair_value_change_notes,9M2026,-94324,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,
+sbc,FY2023,29,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,Stock-based compensation within personnel
+sbc,FY2024,192,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,Stock-based compensation within personnel
+sbc,FY2025,1200,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,Stock-based compensation within personnel
+sbc,9M2025,591,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,Stock-based compensation within personnel
+sbc,9M2026,3300,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,28,2026-11-18,Stock-based compensation within personnel
+adjusted_operating_income,FY2023,-522,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,31,2026-11-18,"Non-GAAP, company definition"
+adjusted_operating_income,FY2024,-2788,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,31,2026-11-18,"Non-GAAP, company definition"
+adjusted_operating_income,FY2025,-4854,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,31,2026-11-18,"Non-GAAP, company definition"
+adjusted_operating_income,9M2025,-3133,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,31,2026-11-18,"Non-GAAP, company definition"
+adjusted_operating_income,9M2026,4081,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,31,2026-11-18,"Non-GAAP, company definition"
+revenue_quarter,Q1-2025,376,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,165,2026-11-18,Unaudited quarterly
+revenue_quarter,Q2-2025,787,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,165,2026-11-18,Unaudited quarterly
+revenue_quarter,Q3-2025,1382,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,165,2026-11-18,Unaudited quarterly
+revenue_quarter,Q4-2025,2040,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,165,2026-11-18,Unaudited quarterly
+revenue_quarter,Q1-2026,4731,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,165,2026-11-18,Unaudited quarterly
+revenue_quarter,Q2-2026,11555,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,165,2026-11-18,Unaudited quarterly
+revenue_quarter,Q3-2026,16956,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,165,2026-11-18,Unaudited quarterly
+operating_income_quarter,Q1-2025,-935,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,165,2026-11-18,Unaudited quarterly
+operating_income_quarter,Q2-2025,-1200,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,165,2026-11-18,Unaudited quarterly
+operating_income_quarter,Q3-2025,-3089,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,165,2026-11-18,Unaudited quarterly
+operating_income_quarter,Q4-2025,-2836,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,165,2026-11-18,Unaudited quarterly
+operating_income_quarter,Q1-2026,-1667,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,165,2026-11-18,Unaudited quarterly
+operating_income_quarter,Q2-2026,974,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,165,2026-11-18,Unaudited quarterly
+operating_income_quarter,Q3-2026,-567,USD mn,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,165,2026-11-18,Unaudited quarterly
