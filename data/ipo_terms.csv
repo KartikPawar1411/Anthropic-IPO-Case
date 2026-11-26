@@ -48,6 +48,10 @@ credit_facility_drawn,0.0,USD mn,https://www.sec.gov/Archives/edgar/data/2130357
 ntbv_per_share_pro_forma_as_adjusted,9.7,USD/share,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,135,2026-11-18,
 dilution_per_share_new_investors,73.3,USD/share,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,135,2026-11-18,
 lead_bookrunners,Goldman Sachs; Morgan Stanley,text,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm,1,2026-11-18,Plus 8 bookrunners and 12 co-managers
+date_drs_confidential,2026-06-01,date,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002130357&type=DRS,EDGAR filing index (form DRS),2026-06-01,Confidential draft registration statement; six DRS/A amendments followed (13-Jul to 9-Oct)
+date_s1a1,2026-11-02,date,https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm,cover,2026-11-02,S-1/A No. 1
+date_s1a3,2026-11-17,date,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm,cover,2026-11-17,S-1/A No. 3; range unchanged at $70-78
+date_effective,2026-11-18,date,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm,1,2026-11-18,Registration statement declared effective; Rule 462(b) S-1MEF filed the same day
 date_public_s1,2026-10-26,date,https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm,cover,2026-10-26,
 date_range_set,2026-11-10,date,https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm,cover,2026-11-10,Peer prices taken at Nasdaq close on this date
 date_pricing,2026-11-18,date,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm,1,2026-11-18,

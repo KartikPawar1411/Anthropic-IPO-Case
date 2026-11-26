@@ -177,3 +177,15 @@ def test_no_hardcoded_outputs():
             continue
         v = wb[ref.rsplit("!", 1)[0].strip("'")][ref.rsplit("!", 1)[1]].value
         assert isinstance(v, str) and v.startswith("="), f"{k} at {ref} is not a formula"
+
+
+def test_tearsheet_is_one_page():
+    import pymupdf
+    pdf = ROOT / "output" / "Anthropic_IPO_Tearsheet.pdf"
+    assert pdf.exists(), "run build_tearsheet.py"
+    assert pymupdf.open(pdf).page_count == 1
+
+
+def test_disclosure_present():
+    for f in ("README.md", "docs/ipo_case.md"):
+        assert "built by Anthropic" in (ROOT / f).read_text(encoding="utf-8"), f

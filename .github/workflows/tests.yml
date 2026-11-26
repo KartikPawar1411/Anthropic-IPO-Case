@@ -1,0 +1,35 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          npm ci
+      - name: Recompute results and check they match the committed copy
+        run: |
+          python src/ipo_case.py > /dev/null
+          git diff --exit-code output/results.json
+      - name: Source register is in sync with the data
+        run: |
+          python scripts/make_sources.py
+          git diff --exit-code docs/sources.md
+      - name: Tests (sourcing, recomputation, share reconciliation, Excel-vs-Python parity)
+        run: python -m pytest -q
+      - name: Deck and tearsheet build
+        run: |
+          node build_deck.js
+          python build_tearsheet.py
