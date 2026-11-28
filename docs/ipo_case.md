@@ -12,9 +12,9 @@
 | Listing-day close | $97.17 (+17.1%) |
 | Close on 25 Nov | $82.79 (−0.3% vs IPO price) |
 
-> **This is a facts-only reconstruction.** Every reported figure is sourced row by row in `data/*.csv`, with URL, page and date. The section on how you would have priced it is left blank for you to write.
+> **A reconstruction plus one labelled view.** Every reported figure is sourced row by row in `data/*.csv`, with URL, page and date. The only judgement is in [How I would have priced it](#how-i-would-have-priced-it-analyst-view), and it is labelled as such.
 >
-> **Disclosure:** this analysis was produced with Claude, a model built by Anthropic.
+> **Disclosure:** this analysis, including the draft of the analyst view, was produced with Claude, a model built by Anthropic.
 
 USD unless stated. Outputs are in USD billion.
 
@@ -95,15 +95,24 @@ Two caveats on the set:
 - **Two of the three peers are also investors.** Google and Microsoft bought in the concurrent private placement.
 - **The peers are a different kind of business.** They are mature and profitable, with LTM operating margins of 33–47%. Anthropic is barely past break-even on an adjusted basis and is growing more than 10x year on year. EV/Revenue is the only multiple that works for both, and even that compares very different businesses.
 
-## How you would have priced it
+## How I would have priced it (analyst view)
 
-> Left for you to write. This build is facts only.
->
-> Inputs you'll likely want are already computed:
-> - Valuation at each price: Valuation sheet.
-> - Peer multiples: Peers sheet.
-> - Demand signals: Demand sheet.
-> - First-week trading: Aftermarket sheet.
+> **This is my judgement, not reported fact.** Every figure comes from `output/results.json` or from `valuation(price)` in `src/ipo_case.py`. Values at $86 and $90 use the same function but are not in the workbook, which stays facts-only.
+
+**View: $83 was about right. I would have marketed a higher range, about $76–84, and still priced at $83, not above it.**
+
+**For pricing higher**
+- Every disclosed demand lever pointed up: $83 was 6.4% above the top of the $70–78 range, primary shares were upsized 19.3%, the greenshoe was exercised in full, and seven strategic buyers took $26.0bn in the concurrent placement at the IPO price.
+- The stock opened at $111.50 and closed day one at $97.17 (+17.1%), leaving $16.0bn "on the table" on the day-one measure.
+
+**Against pricing higher**
+- **The valuation is already stretched.** At $83, EV is 18.1x Q3-2026 run-rate revenue. To trade at the 7.2x peer-median EV/LTM revenue, revenue must reach $170bn, 2.5x the current run-rate. At $90 the hurdle rises to $187bn, or 2.76x (19.9x run-rate).
+- **The market cleared near $83.** The 25-Nov close was $82.79, 0.3% below the IPO price, so the $16.0bn day-one gap had become −$0.24bn within a week. Pricing at $90 would have raised about $7.7bn more of primary money but left IPO buyers about $8.1bn down after one week. That is a poor trade for an issuer that wants a stable aftermarket.
+- **The day-one pop overstates underpricing.** Only 8.4% of shares are in the float, so early trading reflected scarcity as much as value. Public Class A holders also have limited control: Class F carries 50.1% of the votes and Class T elects a majority of the board. Both argue for a discount, not a premium.
+
+**Why a higher range, then?** The range was too low for the demand the filings disclose: the deal priced above it and was upsized. A $76–84 range would have priced inside the range at $83 and still met that demand.
+
+**What would change my mind.** If the +30-day close (21 Dec 2026) is well above $83, the deal was priced too low. If it is below, $83 was a full price.
 
 ## Limitations
 
@@ -119,7 +128,6 @@ Two caveats on the set:
 |---|---|
 | +30-day close (21 Dec 2026), +90-day and +180-day closes for ANT, COMP and NDX | Nasdaq historical data, once the dates pass |
 | Subscription by investor category | Not published for US IPOs, so it can't be filled in |
-| Your pricing view | You |
 
 ## Five questions an interviewer would ask
 
