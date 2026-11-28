@@ -2,9 +2,9 @@
 
 [![tests](https://github.com/KartikPawar1411/Anthropic-IPO-Case/actions/workflows/tests.yml/badge.svg)](https://github.com/KartikPawar1411/Anthropic-IPO-Case/actions/workflows/tests.yml)
 ![sources](https://img.shields.io/badge/sourced_figures-148_from_20_SEC%2FNasdaq_documents-1F2A44)
-![scope](https://img.shields.io/badge/scope-facts_only-2E7D7A)
+![view](https://img.shields.io/badge/analyst_view-%2483_was_about_right-B8642E)
 
-**How Anthropic's $119.5bn IPO (Nasdaq: ANT, first trade 19 November 2026) was priced, sized and received, reconstructed from SEC filings and Nasdaq data.**
+**How Anthropic's $119.5bn IPO (Nasdaq: ANT, first trade 19 November 2026) was priced, sized and received, reconstructed from SEC filings and Nasdaq data, with my own view of where it should have priced.**
 
 **Result.** Anthropic launched at **$70–78**, upsized the primary offering by 19% and priced at **$83**. At that price:
 - Enterprise value was **$1.22tn**, or **34.7x LTM revenue**, against a **7.2x** median for its listed peers.
@@ -62,6 +62,15 @@ These follow mechanically from the filings. None of them is a view on the right 
 
 </details>
 
+## Analyst view: how I would have priced it
+
+> **This is my judgement, not reported fact.** Reasoning and figures are in the [write-up](docs/ipo_case.md#how-i-would-have-priced-it-analyst-view).
+
+- **$83 was about right.** I would have marketed a higher range, about $76–84, and still priced at $83, not above it.
+- **For going higher:** priced 6.4% above the range, 19.3% primary upsize, full greenshoe, $26.0bn strategic placement at the same price, and a +17.1% first day.
+- **Against:** at $83 the stock already needs revenue of 2.5x its Q3 run-rate to reach peer multiples. It was back at $82.79 within a week. At $90, IPO buyers would have been about $8.1bn down after one week, for about $7.7bn of extra primary proceeds. An 8.4% float and founder/trust control argue for a discount.
+- **The test:** the +30-day close on 21 December 2026.
+
 ## Built to be checked
 
 - **Primary sources only:** 148 figures from 20 documents, namely the S-1/A filings, the pricing FWP, the 424B4, the 8-K, the peers' 10-Qs and SEC XBRL data, and Nasdaq closes. Every row in `data/*.csv` carries its URL, page and date. Anything that can't be verified stays blank, with a flag saying why.
@@ -79,10 +88,10 @@ These follow mechanically from the filings. None of them is a view on the right 
 
 ## Scope and disclosure
 
-- **Facts only.** This is a reconstruction, not a recommendation. The "how would you have priced it" section in the write-up is deliberately left for the author's own view.
+- **Facts plus one labelled view.** Everything except the analyst view is a reconstruction from filings. The view lives in the [write-up](docs/ipo_case.md#how-i-would-have-priced-it-analyst-view); the deck, tearsheet and workbook remain facts-only.
 - **Peers.** Alphabet is the only listed competitor the S-1 names. Microsoft and Meta are a stated selection, and two of the three peers bought in the private placement.
 - **Still to come.** The +30-day (21 December 2026), +90-day and +180-day aftermarket checkpoints have not happened yet and are flagged as blank.
-- **Disclosure.** This analysis was produced with Claude, a model built by Anthropic. Every figure comes from SEC filings and Nasdaq data, and the project contains no pricing view.
+- **Disclosure.** This analysis, including the draft of the analyst view, was produced with Claude, a model built by Anthropic. Every figure comes from SEC filings and Nasdaq data.
 
 ## Rebuild
 
