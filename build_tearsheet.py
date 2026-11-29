@@ -154,7 +154,7 @@ def header_band(canvas, doc):
     canvas.setFillColor(colors.HexColor("#5A6578"))
     canvas.drawString(M, 0.28 * inch, "Sources: S-1/A No. 2 (10-Nov-2026), pricing FWP (18-Nov), 424B4 (18-Nov), 8-K (25-Nov), peers' 10-Q filings and SEC XBRL, Nasdaq closes. "
                       "Every figure with URL, page and date: data/*.csv and docs/sources.md.")
-    canvas.drawString(M, 0.17 * inch, "Disclosure: produced with Claude, a model built by Anthropic. This tearsheet reports facts and computed figures only; it contains no pricing view or recommendation.")
+    canvas.drawString(M, 0.17 * inch, "This tearsheet reports facts and computed figures only; it contains no pricing view or recommendation.")
     canvas.restoreState()
 
 
