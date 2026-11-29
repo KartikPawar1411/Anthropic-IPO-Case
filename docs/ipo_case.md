@@ -13,8 +13,6 @@
 | Close on 25 Nov | $82.79 (−0.3% vs IPO price) |
 
 > **A reconstruction plus one labelled view.** Every reported figure is sourced row by row in `data/*.csv`, with URL, page and date. The only judgement is in [How I would have priced it](#how-i-would-have-priced-it-analyst-view), and it is labelled as such.
->
-> **Disclosure:** this analysis, including the draft of the analyst view, was produced with Claude, a model built by Anthropic.
 
 USD unless stated. Outputs are in USD billion.
 
