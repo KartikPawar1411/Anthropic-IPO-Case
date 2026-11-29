@@ -86,7 +86,7 @@ These follow mechanically from the filings. None of them is a view on the right 
   CI also rebuilds the results file and the source register and fails if either drifts from what is committed.
 - **Consistent definitions.** Fully diluted shares count the Amazon notes as the shares they become, plus unvested RSUs and options (treasury method). Net cash is the pro forma $244.6bn. Peers are priced at Nasdaq closes on 10 November 2026, the day the price range was set. Details are in the [write-up](docs/ipo_case.md#method).
 
-## Scope and disclosure
+## Scope
 
 - **Facts plus one labelled view.** Everything except the analyst view is a reconstruction from filings. The view lives in the [write-up](docs/ipo_case.md#how-i-would-have-priced-it-analyst-view); the deck, tearsheet and workbook remain facts-only.
 - **Peers.** Alphabet is the only listed competitor the S-1 names. Microsoft and Meta are a stated selection, and two of the three peers bought in the private placement.
