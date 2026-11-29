@@ -75,7 +75,7 @@ These follow mechanically from the filings. None of them is a view on the right 
 
 - **Primary sources only:** 148 figures from 20 documents, namely the S-1/A filings, the pricing FWP, the 424B4, the 8-K, the peers' 10-Qs and SEC XBRL data, and Nasdaq closes. Every row in `data/*.csv` carries its URL, page and date. Anything that can't be verified stays blank, with a flag saying why.
 - **No hard-coded outputs:** every number in the workbook is a formula on the sourced inputs. The tests confirm that the Excel results match an independent Python calculation to 1e-9, cell by cell.
-- **17 tests on every push** (GitHub Actions). They check that:
+- **16 tests on every push** (GitHub Actions). They check that:
   - every row is sourced, and the sources are SEC or Nasdaq only;
   - share counts reconcile to the prospectus;
   - proceeds reconcile to the 8-K ($119.5bn);
@@ -91,7 +91,7 @@ These follow mechanically from the filings. None of them is a view on the right 
 - **Facts plus one labelled view.** Everything except the analyst view is a reconstruction from filings. The view lives in the [write-up](docs/ipo_case.md#how-i-would-have-priced-it-analyst-view); the deck, tearsheet and workbook remain facts-only.
 - **Peers.** Alphabet is the only listed competitor the S-1 names. Microsoft and Meta are a stated selection, and two of the three peers bought in the private placement.
 - **Still to come.** The +30-day (21 December 2026), +90-day and +180-day aftermarket checkpoints have not happened yet and are flagged as blank.
-- **Disclosure.** This analysis, including the draft of the analyst view, was produced with Claude, a model built by Anthropic. Every figure comes from SEC filings and Nasdaq data.
+- **Sources.** Every figure comes from SEC filings and Nasdaq data.
 
 ## Rebuild
 

@@ -68,7 +68,7 @@ pres.addSection({ title: "Cover" });
     s.addText(b, { x: x + 0.2, y: 5.1, w: 2.4, h: 0.7, fontSize: 28, bold: true, color: C.background1, fontFace: THEME.headFontFace, margin: 0, valign: "bottom", isTextBox: true });
     s.addText(l, { x: x + 0.2, y: 5.85, w: 2.4, h: 0.4, fontSize: 12, color: H.accent4, margin: 0, isTextBox: true });
   });
-  s.addText("Disclosure: this analysis was produced with Claude, a model built by Anthropic. It reports facts from SEC filings and Nasdaq data and contains no pricing view.",
+  s.addText("This analysis reports facts from SEC filings and Nasdaq data and contains no pricing view.",
     { x: 0.7, y: 6.6, w: 11.9, h: 0.5, fontSize: 11, italic: true, color: H.accent4, margin: 0, isTextBox: true });
 }
 

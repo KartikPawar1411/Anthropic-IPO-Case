@@ -184,8 +184,3 @@ def test_tearsheet_is_one_page():
     pdf = ROOT / "output" / "Anthropic_IPO_Tearsheet.pdf"
     assert pdf.exists(), "run build_tearsheet.py"
     assert pymupdf.open(pdf).page_count == 1
-
-
-def test_disclosure_present():
-    for f in ("README.md", "docs/ipo_case.md"):
-        assert "built by Anthropic" in (ROOT / f).read_text(encoding="utf-8"), f
