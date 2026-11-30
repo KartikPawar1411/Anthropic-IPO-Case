@@ -4,7 +4,7 @@
 ![sources](https://img.shields.io/badge/sourced_figures-148_from_20_SEC%2FNasdaq_documents-1F2A44)
 ![view](https://img.shields.io/badge/analyst_view-%2483_was_about_right-B8642E)
 
-**How Anthropic's $119.5bn IPO (Nasdaq: ANT, first trade 19 November 2026) was priced, sized and received, reconstructed from SEC filings and Nasdaq data, with my own view of where it should have priced.**
+**How Anthropic's $93.5bn IPO (Nasdaq: ANT, first trade 19 November 2026), raised alongside a $26.0bn concurrent private placement for $119.5bn in total, was priced, sized and received, reconstructed from SEC filings and Nasdaq data, with my own view of where it should have priced.**
 
 **Result.** Anthropic launched at **$70–78**, upsized the primary offering by 19% and priced at **$83**. At that price:
 - Enterprise value was **$1.22tn**, or **34.7x LTM revenue**, against a **7.2x** median for its listed peers.
@@ -30,6 +30,7 @@ The stock opened at $111.50, closed day one at $97.17 (+17.1%), and was back at 
 | Price range → IPO price | $70–78 → **$83.00** (+6.4% vs top) |
 | Class A sold | 956.4m primary + 147.0m greenshoe (exercised in full) + 23.6m secondary |
 | Concurrent private placement | **$26.0bn** at $83: Google, NVIDIA, AMD, Broadcom, Micron, Microsoft, TSMC |
+| IPO gross proceeds / concurrent placement | **$93.5bn** / $26.0bn |
 | Gross raise / net to company | **$119.5bn** / ≈$117.0bn (98% primary) |
 | Underwriting spread | 0.68%, on base shares only |
 | Market cap at $83: basic / fully diluted | $1.11tn / **$1.47tn** |
