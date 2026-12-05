@@ -106,7 +106,7 @@ K.deck(ROOT / "design" / "slides", "Anthropic IPO - ECM case study", slides, FOO
 kp = [("Total raise", bn(pd["gross_total"]), f"IPO {bn(pd['gross_ipo'])}"), ("Offer price", "$83.00", "range $70–78"),
       ("EV / LTM revenue", mx(v["ev_ltm_revenue"]), f"peer median {mx(ps['ev_ltm_revenue']['median'])}"),
       ("Day one", sg(dm["listing_gain_pct"]), f"close ${dm['listing_close']:.2f}"), ("25 Nov 2026", sg(lt["ANT"]), f"${an['latest_close']:.2f}")]
-onepager = {"page_title": "Anthropic IPO summary", "h": 1180, "board": "Deal one-pager", "eyebrow": "ECM case study · Nasdaq: ANT",
+onepager = {"page_title": "Anthropic IPO summary", "h": 900, "board": "Deal one-pager", "eyebrow": "ECM case study · Nasdaq: ANT",
             "title": "Anthropic IPO: above the range, then back to the offer price",
             "subline": "Priced 18 Nov 2026 · first trade 19 Nov 2026 · USD · reconstructed from SEC filings and Nasdaq data",
             "rec_title": "What the numbers show", "rec_lines": [("Implied revenue:", f"{bn(an['implied_revenue_at_peer_median'], 0)} at the peer median, {mx(an['implied_revenue_x_run_rate'])} Q3 run-rate"),
@@ -128,7 +128,7 @@ onepager = {"page_title": "Anthropic IPO summary", "h": 1180, "board": "Deal one
             "boxes": [("Sources", "S-1/A, pricing FWP, 424B4 and 8-K; peers' 10-Q and SEC XBRL; Nasdaq closes. 148 figures from 20 documents"),
                       ("Facts only", "No pricing view here: the analyst view is in docs/ipo_case.md, labelled as judgement")],
             "foot": FOOT}
-dash = {"page_title": "Anthropic IPO dashboard concept", "h": 1400, "board": "Deal dashboard concept", "brand": "ECM case · Anthropic (ANT)", "tag": "SEC filings",
+dash = {"page_title": "Anthropic IPO dashboard concept", "h": 1110, "board": "Deal dashboard concept", "brand": "ECM case · Anthropic (ANT)", "tag": "SEC filings",
         "toggles": ["$83 IPO", "$97.17 day one"], "toggle_label": "Price point",
         "nav": ["Overview", "Offer terms", "Valuation", "Peers", "Share-count sensitivity", "Proceeds", "Demand", "Aftermarket", "Sources"],
         "side_note": ("Checks", "12 workbook integrity checks", "Python and Excel compute the same values"),
