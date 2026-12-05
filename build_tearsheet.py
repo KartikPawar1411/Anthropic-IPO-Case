@@ -19,7 +19,7 @@ R = json.loads((ROOT / "output" / "results.json").read_text())
 OUT = ROOT / "output" / "Anthropic_IPO_Tearsheet.pdf"
 
 NAVY, TEAL, SLATE, STEEL, MINT, RED, LIGHT = (colors.HexColor(h) for h in
-                                              ("#1F2A44", "#2E7D7A", "#8A97A8", "#3C5A80", "#A9CFC9", "#A23B2A", "#EEF1F5"))
+                                              ("#0A2540", "#1F5AA6", "#C3CCD8", "#7F9CC2", "#A9C1E0", "#B42318", "#EEF2F7"))
 t, op, v, vc = R["terms"], R["operating"], R["valuation"]["ipo_price"], R["valuation"]
 pd, dm, am, an, ps, pm = R["proceeds"], R["demand"], R["aftermarket"], R["analytics"], R["peer_summary"], R["peers"]
 
@@ -32,8 +32,8 @@ FIN = {}
 for _r in __import__("csv").DictReader(open(ROOT / "data" / "financials.csv", encoding="utf-8")):
     FIN.setdefault(_r["metric"], {})[_r["period"]] = float(_r["value"]) if _r["value"] else None
 
-base = ParagraphStyle("b", fontName="Helvetica", fontSize=7.8, leading=9.6, textColor=colors.HexColor("#1C2430"))
-small = ParagraphStyle("s", parent=base, fontSize=6.4, leading=7.8, textColor=colors.HexColor("#5A6578"))
+base = ParagraphStyle("b", fontName="Helvetica", fontSize=7.8, leading=9.6, textColor=colors.HexColor("#0A2540"))
+small = ParagraphStyle("s", parent=base, fontSize=6.4, leading=7.8, textColor=colors.HexColor("#5E6878"))
 head = ParagraphStyle("h", parent=base, fontName="Helvetica-Bold", fontSize=8.6, leading=10.5, textColor=NAVY, spaceAfter=2)
 W, H = landscape(letter)
 M = 0.4 * inch
@@ -43,7 +43,7 @@ COLW = (W - 2 * M - 2 * 0.22 * inch) / 3
 def kv(rows, widths=(1.25 * inch, None)):
     w0 = widths[0]
     tbl = Table([[Paragraph(a, base), Paragraph(b, base)] for a, b in rows], colWidths=[w0, COLW - w0])
-    tbl.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("LINEBELOW", (0, 0), (-1, -1), 0.3, colors.HexColor("#D9DEE3")),
+    tbl.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("LINEBELOW", (0, 0), (-1, -1), 0.3, colors.HexColor("#D0D7E1")),
                              ("LEFTPADDING", (0, 0), (-1, -1), 2), ("RIGHTPADDING", (0, 0), (-1, -1), 2),
                              ("TOPPADDING", (0, 0), (-1, -1), 1.6), ("BOTTOMPADDING", (0, 0), (-1, -1), 1.6),
                              ("FONTNAME", (0, 0), (0, -1), "Helvetica-Bold")]))
@@ -53,11 +53,11 @@ def kv(rows, widths=(1.25 * inch, None)):
 def grid(rows, widths, bold_last=False):
     data = [[Paragraph(f"<b>{c}</b>" if i == 0 else c, base) for c in r] for i, r in enumerate(rows)]
     tbl = Table(data, colWidths=widths)
-    st = [("BACKGROUND", (0, 0), (-1, 0), LIGHT), ("LINEBELOW", (0, 0), (-1, -1), 0.3, colors.HexColor("#D9DEE3")),
+    st = [("BACKGROUND", (0, 0), (-1, 0), LIGHT), ("LINEBELOW", (0, 0), (-1, -1), 0.3, colors.HexColor("#D0D7E1")),
           ("LEFTPADDING", (0, 0), (-1, -1), 2), ("RIGHTPADDING", (0, 0), (-1, -1), 2),
           ("TOPPADDING", (0, 0), (-1, -1), 1.4), ("BOTTOMPADDING", (0, 0), (-1, -1), 1.4)]
     if bold_last:
-        st.append(("BACKGROUND", (0, -1), (-1, -1), colors.HexColor("#E3F0EE")))
+        st.append(("BACKGROUND", (0, -1), (-1, -1), colors.HexColor("#E4ECF6")))
     tbl.setStyle(TableStyle(st))
     return tbl
 
@@ -77,7 +77,7 @@ def bar_h(labels, values, fills, title, width, height=1.45 * inch, fmt="%.1fx"):
     c.bars.strokeColor = None
     for i, f in enumerate(fills):
         c.bars[(0, i)].fillColor = f
-    c.categoryAxis.strokeColor = colors.HexColor("#BFC6D0")
+    c.categoryAxis.strokeColor = colors.HexColor("#C3CCD8")
     d.add(c)
     d.add(String(0, height - 10, title, fontName="Helvetica-Bold", fontSize=7.6, fillColor=NAVY))
     return d
@@ -151,7 +151,7 @@ def header_band(canvas, doc):
         canvas.drawRightString(x, H - 0.6 * inch, lab)
         x -= wbig + 0.3 * inch
     canvas.setFont("Helvetica", 6.2)
-    canvas.setFillColor(colors.HexColor("#5A6578"))
+    canvas.setFillColor(colors.HexColor("#5E6878"))
     canvas.drawString(M, 0.28 * inch, "Sources: S-1/A No. 2 (10-Nov-2026), pricing FWP (18-Nov), 424B4 (18-Nov), 8-K (25-Nov), peers' 10-Q filings and SEC XBRL, Nasdaq closes. "
                       "Every figure with URL, page and date: data/*.csv and docs/sources.md.")
     canvas.drawString(M, 0.17 * inch, "This tearsheet reports facts and computed figures only; it contains no pricing view or recommendation.")

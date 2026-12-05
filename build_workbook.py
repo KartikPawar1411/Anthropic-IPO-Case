@@ -14,7 +14,7 @@ sys.path.insert(0, str(ROOT / "src"))
 import ipo_case as m  # noqa: E402
 
 OUT = ROOT / "output" / "Anthropic_IPO_Case.xlsx"
-NAVY = "1F2A44"
+NAVY = "0A2540"
 BLUE, BLACK = Font(name="Calibri", size=10, color="0000FF"), Font(name="Calibri", size=10)
 BOLD, NOTE = Font(name="Calibri", size=10, bold=True), Font(name="Calibri", size=9, italic=True, color="595959")
 WHITE_B, TITLE = Font(name="Calibri", size=10, bold=True, color="FFFFFF"), Font(name="Calibri", size=14, bold=True, color=NAVY)

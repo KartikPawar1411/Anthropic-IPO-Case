@@ -1,8 +1,8 @@
 # Anthropic IPO | ECM case study
 
 [![tests](https://github.com/KartikPawar1411/Anthropic-IPO-Case/actions/workflows/tests.yml/badge.svg)](https://github.com/KartikPawar1411/Anthropic-IPO-Case/actions/workflows/tests.yml)
-![sources](https://img.shields.io/badge/sourced_figures-148_from_20_SEC%2FNasdaq_documents-1F2A44)
-![view](https://img.shields.io/badge/analyst_view-%2483_was_about_right-B8642E)
+![sources](https://img.shields.io/badge/sourced_figures-148_from_20_SEC%2FNasdaq_documents-0A2540)
+![view](https://img.shields.io/badge/analyst_view-%2483_was_about_right-1F5AA6)
 
 **How Anthropic's $93.5bn IPO (Nasdaq: ANT, first trade 19 November 2026), raised alongside a $26.0bn concurrent private placement for $119.5bn in total, was priced, sized and received, reconstructed from SEC filings and Nasdaq data, with my own view of where it should have priced.**
 
@@ -22,6 +22,7 @@ The stock opened at $111.50, closed day one at $97.17 (+17.1%), and was back at 
 | [**Workbook**](output/Anthropic_IPO_Case.xlsx) | Eight sheets with every output a live formula; 12 integrity checks on the Checks sheet |
 | [**Write-up**](docs/ipo_case.md) | Method, definitions, peer selection, limitations, five interview questions with answers |
 | [**Source register**](docs/sources.md) | Every primary document and the figures it supports; generated from the data |
+| [**Presentation design**](design/) | A 10-slide web deck, a deal one-pager and a dashboard concept, all read from output/results.json; facts only |
 
 ## The deal in 30 seconds
 
@@ -94,6 +95,20 @@ These follow mechanically from the filings. None of them is a view on the right 
 - **Still to come.** The +30-day (21 December 2026), +90-day and +180-day aftermarket checkpoints have not happened yet and are flagged as blank.
 - **Sources.** Every figure comes from SEC filings and Nasdaq data.
 
+## Presentation design
+
+`design/` adds a presentation layer in the same navy and blue palette as the deck, tearsheet and workbook.
+`python design/build_design.py` regenerates all of it from `output/results.json` and `data/financials.csv`:
+
+- `design/slides/project/`: a 10-slide web deck (one HTML file per slide plus a shared `deck.css`)
+- `design/canvas/project/`: a deal one-pager (`Main.dc.html`) and a dashboard concept for the case (`Dashboard.dc.html`)
+
+Like the deck and tearsheet, it reports facts only; the analyst view stays in the write-up.
+
+| One-pager | Deck |
+|---|---|
+| ![Deal one-pager](design/preview/one_pager.png) | ![Deck slides](design/preview/deck_slides_1.png) |
+
 ## Rebuild
 
 ```powershell
@@ -106,7 +121,7 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 
 1. Compute the results from the CSVs (`src/ipo_case.py`).
 2. Build the workbook and recalculate it in desktop Excel.
-3. Build the deck (`pptxgenjs`) and the tearsheet (`reportlab`).
+3. Build the deck (`pptxgenjs`), the tearsheet (`reportlab`) and the web design layer (`design/build_design.py`).
 4. Regenerate the source register.
 5. Export the README images.
 6. Run the tests.
@@ -120,4 +135,5 @@ tests/       test_ipo_case.py
 docs/        ipo_case.md (write-up), sources.md (register), img/ (README images)
 scripts/     apply_theme.js, make_sources.py, export_images.ps1
 output/      workbook, deck, tearsheet, results.json, cell_map.json
+design/      build_design.py, slides/ (web deck), canvas/ (one-pager, dashboard concept), preview/
 ```
