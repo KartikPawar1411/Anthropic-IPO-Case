@@ -68,7 +68,7 @@ slides = [
     {"type": "bars", "id": "peer", "eyebrow": "Peer multiples, 10-Nov closes", "title": f"{mx(v['ev_ltm_revenue'])} LTM revenue against a {mx(ps['ev_ltm_revenue']['median'])} peer median",
      "rows": peer_bars, "note": "EV / LTM revenue. Alphabet is the only listed competitor the S-1 names; Microsoft and Meta are a stated selection."},
     {"type": "table", "id": "numbers", "eyebrow": "What the numbers show", "title": f"Every share-count definition leaves the multiple above {int(an['sensitivity_low'])}x",
-     "header": ["Definition at $83", "Shares", "EV", "EV / LTM rev.", "x peer median"], "widths": [44, 13, 13, 15, 15], "hl": 4, "rows": sens_rows,
+     "header": ["Definition at $83", "Shares", "EV", "EV / LTM rev.", "x peer median"], "widths": [44, 13, 13, 15, 15], "hl": 3, "rows": sens_rows,
      "points": [f"At the peer median, $83 needs {bn(an['implied_revenue_at_peer_median'], 0)} of LTM revenue: {mx(an['implied_revenue_x_run_rate'])} the Q3 run-rate.",
                 f"9M revenue grew {sg(an['anthropic_growth_9m'], 0)} against a {pc(an['peer_growth_median'], 0)} peer median."]},
     {"type": "split", "id": "growth", "eyebrow": "Operating record, 424B4", "title": f"Quarterly revenue went from {bn(Q[qs[0]] / 1000)} to {bn(Q[qs[-1]] / 1000)} in seven quarters",
