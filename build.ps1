@@ -15,6 +15,7 @@ Step "Build Excel workbook"    { python build_workbook.py }
 Step "Recalculate in Excel"    { powershell -NoProfile -ExecutionPolicy Bypass -File recalc.ps1 }
 Step "Build deck"              { node build_deck.js }
 Step "Build tearsheet"         { python build_tearsheet.py }
+Step "Build design layer"      { python design/build_design.py }
 Step "Write source register"   { python scripts/make_sources.py }
 Step "Export README images"    { powershell -NoProfile -ExecutionPolicy Bypass -File scripts/export_images.ps1 }
 Step "Run tests"               { python -m pytest -q }

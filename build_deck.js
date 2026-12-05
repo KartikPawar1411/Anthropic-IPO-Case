@@ -9,8 +9,8 @@ const R = JSON.parse(fs.readFileSync(path.join(__dirname, "output", "results.jso
 const OUT = path.join(__dirname, "output", "Anthropic_IPO_Case.pptx");
 const THEME = {
   name: "ECM Case", headFontFace: "Cambria", bodyFontFace: "Calibri",
-  colors: { dk1: "1C2430", lt1: "FFFFFF", dk2: "1F2A44", lt2: "EEF1F5", accent1: "2E7D7A", accent2: "8A97A8",
-            accent3: "3C5A80", accent4: "A9CFC9", accent5: "4E7D5B", accent6: "A23B2A", hlink: "3C5A80", folHlink: "8A97A8" },
+  colors: { dk1: "0A2540", lt1: "FFFFFF", dk2: "0A2540", lt2: "EEF2F7", accent1: "1F5AA6", accent2: "5E6878",
+            accent3: "0A2540", accent4: "A9C1E0", accent5: "1F5AA6", accent6: "B42318", hlink: "1F5AA6", folHlink: "5E6878" },
 };
 const H = THEME.colors;
 const t = R.terms, op = R.operating, vc = R.valuation, v = vc.ipo_price, ps = R.peer_summary, pd = R.proceeds, dm = R.demand, am = R.aftermarket;
@@ -39,7 +39,7 @@ pres.defineSlideMaster({ title: "CONTENT", background: { color: H.lt1 }, objects
 
 const chartText = { catAxisLabelFontFace: "+mn-lt", valAxisLabelFontFace: "+mn-lt", dataLabelFontFace: "+mn-lt", titleFontFace: "+mn-lt", legendFontFace: "+mn-lt" };
 const quiet = () => ({ ...chartText, catAxisLabelColor: H.dk1, valAxisLabelColor: H.accent2, catAxisLabelFontSize: 11, valAxisLabelFontSize: 10,
-  dataLabelFontSize: 11, dataLabelColor: H.dk1, valGridLine: { color: "D9DEE3", size: 0.5 }, catGridLine: { style: "none" },
+  dataLabelFontSize: 11, dataLabelColor: H.dk1, valGridLine: { color: "D0D7E1", size: 0.5 }, catGridLine: { style: "none" },
   showTitle: true, titleFontSize: 13, titleColor: H.dk2 });
 const content = (title, source, section) => { const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: section }); s.addText(title, { placeholder: "title" }); s.addText(source, { placeholder: "source" }); return s; };
 function stat(s, x, y, w, h, big, label, color, nm) {
@@ -52,7 +52,7 @@ const bullets = (s, items, x, y, w, h, size = 13) => s.addText(items.map((it, i)
 function table(s, rows, opt) {
   const hd = (x) => ({ text: x, options: { bold: true, color: C.background1, fill: { color: C.text2 }, fontSize: opt.fontSize || 12 } });
   s.addTable(rows.map((r, i) => (i ? r.map((c) => (typeof c === "object" ? c : { text: String(c) })) : r.map(hd))),
-    { fontSize: 12, color: C.text1, border: { type: "solid", pt: 0.5, color: "D9DEE3" }, fill: { color: C.background1 }, valign: "middle", margin: 0.05, ...opt });
+    { fontSize: 12, color: C.text1, border: { type: "solid", pt: 0.5, color: "D0D7E1" }, fill: { color: C.background1 }, valign: "middle", margin: 0.05, ...opt });
 }
 
 // 1. Cover
