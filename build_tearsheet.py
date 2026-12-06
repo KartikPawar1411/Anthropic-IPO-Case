@@ -170,7 +170,7 @@ def header_band(canvas, doc):
     canvas.rect(0, H - 0.78 * inch - 2.5, W, 2.5, stroke=0, fill=1)
     canvas.setFont("Helvetica", 5.8)
     canvas.setFillColor(colors.HexColor("#A9C1E0"))
-    canvas.drawRightString(W - M, H - 0.16 * inch, "FOR DISCUSSION PURPOSES ONLY")
+    canvas.drawRightString(W - M, H - 0.16 * inch, "STRICTLY PRIVATE AND CONFIDENTIAL  |  FOR DISCUSSION PURPOSES ONLY")
     canvas.setStrokeColor(colors.HexColor("#D0D7E1"))
     canvas.setLineWidth(0.5)
     canvas.line(M, 0.37 * inch, W - M, 0.37 * inch)
