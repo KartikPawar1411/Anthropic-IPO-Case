@@ -275,7 +275,7 @@ def col3():
 
 doc = SimpleDocTemplate(str(OUT), pagesize=landscape(letter), leftMargin=M, rightMargin=M, topMargin=0.92 * inch, bottomMargin=0.42 * inch,
                         title="Anthropic IPO tearsheet", author="ECM case study", subject="Facts-only IPO tearsheet")
-layout = Table([[col1(), col2(), col3()]], colWidths=[COLW, COLW, COLW])
+layout = Table([[col1(), col2(), col3()]], colWidths=[COLW, COLW + 0.22 * inch, COLW + 0.22 * inch])  # the gap is the left padding of columns 2 and 3
 layout.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 0),
                             ("LEFTPADDING", (1, 0), (2, 0), 0.22 * inch)]))
 doc.build([layout], onFirstPage=header_band)
